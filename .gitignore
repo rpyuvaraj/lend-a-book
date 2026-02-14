@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# Flutter
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.packages
+mobile/build/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
